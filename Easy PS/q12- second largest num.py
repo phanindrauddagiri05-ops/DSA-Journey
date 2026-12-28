@@ -14,15 +14,14 @@ for i in range(n):
     b=int(input("Enter a value:"))
     a=a+[b]
 x=a[0]  #If the array contains only negative numbers (x = 0), your output will incorrectly be 0., so Instead of initializing x = 0, initialize x with the first element of the array.
-z=0
+z=a[0]
 for i in a:
     if i>x:
         x=i
-        t=x
-        if i==x:
-            continue
-        elif i>t:
-            z=i
+    if x==i:
+        continue
+    elif i>z:
+        z=i
         
-
+print(f"First Largest Number in array is: {x}")
 print(f"Second Largest Number in array is: {z}")
